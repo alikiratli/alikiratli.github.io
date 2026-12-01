@@ -40,3 +40,10 @@ GitHub Pages: Repository `alikiratli/alikiratli.github.io`, Adresse https://alik
 ## Logo „AK Books“
 - Verlagskarte oben im Abschnitt „Lernbücher“ (Klasse `publisher-card`), verlinkt auf die Amazon-Autorenseite.
 - Datei: `assets/img/books/ak-books-logo.webp` (320 px, aus `Zarif AK Kitap Yayıncılık Logosu.png` verkleinert).
+
+## Roman-Kaufbuttons (3 Sprachen)
+Jede Romankarte kann eine Leiste `<div class="buy-links">` mit je einem Button pro Sprache haben (in allen drei Seiten: `index.html`, `en/`, `tr/`).
+Noch nicht erschienen: `<span class="btn btn-disabled" aria-disabled="true">Deutsch · bald</span>`
+Erschienen: `<a class="btn btn-primary" href="AMAZON-LINK" target="_blank" rel="noopener">Deutsch ›</a>`
+Aktuell aktiv: „The Last Lesson“ (EN) → https://amzn.eu/d/0iDlxr0o · „Die letzte Stunde“ (DE) → https://amzn.eu/d/010uq6w9 (jeweils Taschenbuch + Kindle).
+Türkisch („Son Ders“): Amazon unterstützt kein Türkisch → E-Book bei Google Play Bücher eingereicht (Prüfung ca. 1 Monat). Danach Button mit Google-Play-Link aktivieren.

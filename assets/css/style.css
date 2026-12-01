@@ -208,6 +208,10 @@ a.cover:hover img { transform: translateY(-5px) rotate(-1deg); box-shadow: 0 16p
 .novel .vols { display: flex; gap: .4rem; margin-top: 1rem; }
 .novel .vols img { width: 42px; border-radius: 3px; box-shadow: none; }
 .langs { font-size: .8rem; color: #9aa6c2; }
+.novel .buy-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.novel .buy-links .btn { padding: .45rem .95rem; font-size: .85rem; }
+.novel .buy-links .btn-disabled { background: rgba(255,255,255,.08); color: #9aa6c2; }
+.novel .buy-note { display: block; margin-top: .5rem; font-size: .78rem; color: #9aa6c2; }
 .novels-note {
   margin-top: 2.2rem; text-align: center; color: var(--muted);
   background: var(--paper); border: 1px dashed var(--line); border-radius: var(--radius); padding: 1.2rem;
