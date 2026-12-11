@@ -45,5 +45,10 @@ GitHub Pages: Repository `alikiratli/alikiratli.github.io`, Adresse https://alik
 Jede Romankarte kann eine Leiste `<div class="buy-links">` mit je einem Button pro Sprache haben (in allen drei Seiten: `index.html`, `en/`, `tr/`).
 Noch nicht erschienen: `<span class="btn btn-disabled" aria-disabled="true">Deutsch · bald</span>`
 Erschienen: `<a class="btn btn-primary" href="AMAZON-LINK" target="_blank" rel="noopener">Deutsch ›</a>`
-Aktuell aktiv: „The Last Lesson“ (EN) → https://amzn.eu/d/0iDlxr0o · „Die letzte Stunde“ (DE) → https://amzn.eu/d/0h6Zt6lA (jeweils Taschenbuch + Kindle).
+Aktuell aktiv: „Das Wildherz-Rudel“ (DE) → https://amzn.eu/d/0eJ7m1HS · „The Wildheart Pack“ (EN) → https://amzn.eu/d/09nKU98o · „The Last Lesson“ (EN) → https://amzn.eu/d/0iDlxr0o · „Die letzte Stunde“ (DE) → https://amzn.eu/d/0h6Zt6lA (jeweils Taschenbuch + Kindle).
 Türkisch („Son Ders“): Amazon unterstützt kein Türkisch → E-Book bei Google Play Bücher eingereicht (Prüfung ca. 1 Monat). Danach Button mit Google-Play-Link aktivieren.
+
+## Romane auf der Website
+Klutert schweigt · Galaxienkriege · Die letzte Stunde · Das Wildherz-Rudel · Gold des Rheins · Der Teufelsbund (3 Bände) · Unter dem Rauschen · Perchtennacht.
+Cover liegen als `gold-des-rheins.webp`, `teufelsbund-1..3.webp`, `unter-dem-rauschen.webp`, `perchtennacht.webp` in `assets/img/books/`.
+Beim Erscheinen: Badge auf `badge-live` setzen und eine `buy-links`-Leiste ergänzen (siehe oben).
