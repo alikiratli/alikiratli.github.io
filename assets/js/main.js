@@ -26,6 +26,9 @@ const lbImg = lb.querySelector('img');
 document.querySelectorAll('.shots img').forEach(img => img.addEventListener('click', () => {
   lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('open');
 }));
+document.querySelectorAll('[data-lightbox]').forEach(el => el.addEventListener('click', () => {
+  lbImg.src = el.dataset.lightbox; lbImg.alt = el.dataset.alt || ''; lb.classList.add('open');
+}));
 lb.addEventListener('click', () => lb.classList.remove('open'));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
 

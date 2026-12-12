@@ -211,6 +211,11 @@ a.cover:hover img { transform: translateY(-5px) rotate(-1deg); box-shadow: 0 16p
 .novel .buy-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
 .novel .buy-links .btn { padding: .45rem .95rem; font-size: .85rem; }
 .novel .buy-links .btn-disabled { background: rgba(255,255,255,.08); color: #9aa6c2; }
+.novel .btn-poster {
+  background: transparent; border-color: var(--amber); color: var(--amber);
+  font-family: inherit; cursor: pointer; line-height: 1.2;
+}
+.novel .btn-poster:hover, .novel .btn-poster:focus-visible { background: var(--amber); color: var(--navy); }
 .novel .buy-note { display: block; margin-top: .5rem; font-size: .78rem; color: #9aa6c2; }
 .novels-note {
   margin-top: 2.2rem; text-align: center; color: var(--muted);
